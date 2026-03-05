@@ -1,0 +1,6 @@
+node_modules/
+.npmrc
+*/node_modules/
+packages/*/dist/
+.DS_Store
+*.log
