@@ -1,0 +1,23 @@
+{
+  "name": "clinex-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Clinex: Codex-like Linux experience on top of Cline CLI",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run -w @clinex/core build && npm run -w @clinex/daemon build && npm run -w @clinex/dashboard build && npm run -w @clinex/plugin-sdk build && npm run -w @clinex/cli build",
+    "dev": "npm run -w @clinex/cli dev",
+    "test": "npm run -w @clinex/core test && npm run -w @clinex/daemon test && npm run -w @clinex/dashboard test && npm run -w @clinex/plugin-sdk test && npm run -w @clinex/cli test",
+    "lint": "npm run -w @clinex/core lint && npm run -w @clinex/daemon lint && npm run -w @clinex/dashboard lint && npm run -w @clinex/plugin-sdk lint && npm run -w @clinex/cli lint"
+  },
+  "devDependencies": {
+    "@types/node": "^24.6.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.2"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

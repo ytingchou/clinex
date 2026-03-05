@@ -1,0 +1,25 @@
+{
+  "name": "@clinex/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "clinex": "dist/bin/clinex.js",
+    "clinexd": "dist/bin/clinexd.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx src/bin/clinex.ts",
+    "test": "echo 'No package tests yet'",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@clinex/core": "0.1.0",
+    "@clinex/daemon": "0.1.0",
+    "@clinex/dashboard": "0.1.0",
+    "@clinex/plugin-sdk": "0.1.0",
+    "@iarna/toml": "^2.2.5",
+    "commander": "^14.0.1"
+  }
+}
